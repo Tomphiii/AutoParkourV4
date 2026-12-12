@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "autoparkour",
+  "version": "${version}",
+  "name": "AutoParkour AI v4",
+  "description": "Zero-GC 240Hz autonomní AI parkour engine s FIFO/Chain detekcí generovaných bloků, Anti-Void pojistkou, fázovým rozběhem na 3b+1y/3x1+1y a 45° air-strafe boostem pro Minecraft 26.3.",
+  "authors": ["AutoParkour"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "cz.autoparkour.AutoParkourClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
